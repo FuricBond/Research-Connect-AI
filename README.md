@@ -13,7 +13,7 @@ deadline in your own time zone, and keep your research work in one place.
 ![Next.js 15](https://img.shields.io/badge/Next.js-15.5-000000?logo=nextdotjs&logoColor=white)
 ![PostgreSQL 16 + pgvector](https://img.shields.io/badge/PostgreSQL-16%20%2B%20pgvector-4169E1?logo=postgresql&logoColor=white)
 
-[Live showcase](https://research-connect-ai-abcd-bcd6.vercel.app) · [Getting started](#getting-started) ·
+[Live showcase](https://research-connect-ai-abcd-bcd6.vercel.app/) · [Getting started](#getting-started) ·
 [Architecture](#system-architecture) · [How it works](#how-it-works) · [Deployment](#deployment) ·
 [Testing](#testing-and-quality-assurance) · [Known limitations](#known-limitations)
 
